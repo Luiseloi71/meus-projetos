@@ -1,2 +1,2 @@
-# meus projetos
-primeiro projeto
+# meus projetos !
+primeiro projeto assistindo video aula ! 
